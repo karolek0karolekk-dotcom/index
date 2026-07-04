@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>FIRMA - Strona Główna</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; color: #4a4a4a; text-align: center; }
+        header { border-bottom: 1px solid #f0f0f0; padding: 20px; display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; }
+        .logo { font-weight: bold; font-size: 22px; }
+        .logo span { color: #d9232d; }
+        nav a { font-size: 14px; color: #555; text-decoration: none; padding: 5px 10px; }
+        nav a.active { color: #d9232d; border-bottom: 2px solid #d9232d; font-weight: bold; }
+        .hero { background: #24292e; color: white; padding: 100px 20px; font-size: 24px; font-weight: bold; text-transform: uppercase; }
+        .content { padding: 50px 20px; max-width: 800px; margin: 0 auto; }
+        .line { width: 40px; height: 2px; background: #d9232d; margin: 10px auto 30px auto; }
+        
+        /* Styl dla nowej grafiki */
+        .content-img { 
+            width: 100%; 
+            max-width: 550px; 
+            height: auto; 
+            margin-top: 20px; 
+            border-radius: 4px; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+        }
+
+        footer { background: #444; color: #ccc; padding: 30px; font-size: 11px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">FIR<span>MA</span></div>
+        <nav>
+            <!-- Tutaj są Twoje odnośniki href do podstron -->
+            <a href="index.html" class="active">Strona główna</a> | 
+            <a href="o-firmie.html">O firmie</a> | 
+            <a href="uslugi.html">Usługi</a> | 
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        USŁUGI DLA BIZNESU
+    </div>
+
+    <div class="content">
+        <h2>Witamy w FIRMA</h2>
+        <div class="line"></div>
+        <p>Nowoczesne rozwiązania telekomunikacyjne i teletechniczne dla biznesu oraz sektora publicznego. Kliknij w menu powyżej, aby przetestować przechodzenie do podstron za pomocą href!</p>
+        
+        <!-- TUTAJ DODAŁEM GRAFIKĘ Z LINKU INTERNETOWEGO -->
+        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=800" alt="Infrastruktura sieciowa" class="content-img">
+    </div>
+
+    <footer>
+        <p>FIRMA Sp. z o.o. z siedzibą w Lublinie, ul. x , xx-xxx Lublin.</p>
+    </footer>
+
+</body>
+</html>
